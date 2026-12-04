@@ -27,20 +27,39 @@ void arithmetic_sum() {
     (void)total;
 }
 
+void swap_values() {
+    int a = 5, b = 11;
+    int tmp = a;
+    a = b;
+    b = tmp;
+    (void)a;
+    (void)b;
+}
+
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
 extern "C" int cobalt_orbit();
-extern "C" void vivid_thorn();
-extern "C" void hidden_hollow();
-extern "C" void clever_ripple();
-extern "C" void placid_thorn();
+extern "C" void verdant_spruce();
+extern "C" void verdant_boulder();
+extern "C" void prime_compass();
 
 int main() {
     half_value();
     count_zeros();
     is_even();
     arithmetic_sum();
-    vivid_thorn();
-    hidden_hollow();
-    clever_ripple();
-    placid_thorn();
+    swap_values();
+    count_bits();
+    verdant_spruce();
+    verdant_boulder();
+    prime_compass();
     return cobalt_orbit();
 }
